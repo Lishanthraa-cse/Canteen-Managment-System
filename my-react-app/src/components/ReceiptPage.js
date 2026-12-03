@@ -61,7 +61,7 @@ const ReceiptPage = () => {
             <div className="invoice-brand">
               <img src={campusLogo} alt="CampusEats" className="receipt-brand-logo" />
               <div>
-                <h2>CAMPUSEATS SMART CANTEEN</h2>
+                <h2>CAMPUSEATS</h2>
                 <p>Express Campus Dining & Real-time Food Delivery</p>
                 <span>FSSAI License: 12421008000192 • GSTIN: 33AAAAA0000A1Z5</span>
               </div>

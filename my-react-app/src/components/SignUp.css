@@ -34,23 +34,6 @@
   margin-bottom: 24px;
 }
 
-.auth-brand-logo {
-  height: 58px;
-  width: auto;
-  max-width: 220px;
-  object-fit: contain;
-  margin: 0 auto 12px;
-  display: block;
-}
-
-body.dark-theme .auth-brand-logo,
-[data-theme="dark"] .auth-brand-logo,
-.signup-page-root.dark-theme .auth-brand-logo {
-  background: #ffffff;
-  padding: 4px 10px;
-  border-radius: 10px;
-}
-
 .signup-card-header h1 {
   font-size: 1.75rem;
   font-weight: 900;
@@ -125,4 +108,17 @@ body.dark-theme .signup-card-header h1 {
 
 body.dark-theme .signup-card-header p {
   color: #94a3b8 !important;
+}
+
+@media (max-width: 480px) {
+  .signup-page-root {
+    padding: 16px 12px;
+  }
+  .signup-card-box {
+    padding: 24px 18px;
+    border-radius: 18px;
+  }
+  .signup-card-header h1 {
+    font-size: 1.48rem;
+  }
 }

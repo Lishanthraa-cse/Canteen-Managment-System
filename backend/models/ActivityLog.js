@@ -21,7 +21,7 @@ const ActivityLogSchema = new mongoose.Schema(
     },
     adminEmail: {
       type: String,
-      default: "admin@srec.ac.in",
+      default: "admin@campuseats.com",
     },
   },
   { timestamps: true }

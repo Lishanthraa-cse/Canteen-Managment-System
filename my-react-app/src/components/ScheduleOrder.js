@@ -12,7 +12,7 @@ const ScheduleOrder = () => {
   const [selectedItem, setSelectedItem] = useState(null);
   const [customerName, setCustomerName] = useState(currentUser?.name || "");
   const [phone, setPhone] = useState(currentUser?.phone || "");
-  const email = currentUser?.email || "student@srec.ac.in";
+  const email = currentUser?.email || "student@campuseats.com";
   const [scheduleTime, setScheduleTime] = useState("12:30 PM");
   const tableNumber = "Counter Pickup";
   const [quantity, setQuantity] = useState(1);

@@ -38,7 +38,7 @@ const CartPage = () => {
 
     const orderPayload = {
       customerName: currentUser?.name || "Student",
-      email: currentUser?.email || "student@srec.ac.in",
+      email: currentUser?.email || "student@campuseats.com",
       phone: phone || "Not Provided",
       tableNumber: diningMode === "dine-in" ? `Table ${tableNumber}` : "Counter Pickup",
       items: cart,

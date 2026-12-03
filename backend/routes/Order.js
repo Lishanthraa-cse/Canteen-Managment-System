@@ -6,7 +6,7 @@ const ActivityLog = require("../models/ActivityLog");
 const authenticateAdmin = require("../middleware/authenticateAdmin");
 
 // Helper to log admin actions
-const logAction = async (action, details, ip = "127.0.0.1", adminEmail = "admin@srec.ac.in") => {
+const logAction = async (action, details, ip = "127.0.0.1", adminEmail = "admin@campuseats.com") => {
   try {
     await ActivityLog.create({ action, details, ip, adminEmail, status: "Success" });
   } catch (e) {
@@ -49,7 +49,7 @@ router.post("/", async (req, res) => {
 
     const newOrder = new Order({
       customerName: customerName || (email ? email.split("@")[0] : "Student"),
-      email: email || "guest@srec.ac.in",
+      email: email || "guest@campuseats.com",
       phone: phone || "Not Provided",
       tableNumber: tableNumber || "Counter Pickup",
       items: formattedItems,

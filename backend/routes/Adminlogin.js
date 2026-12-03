@@ -9,7 +9,7 @@ const ActivityLog = require("../models/ActivityLog");
 const authenticateAdmin = require("../middleware/authenticateAdmin");
 
 // Helper to log admin actions
-const logAction = async (action, details, ip = "127.0.0.1", adminEmail = "admin@srec.ac.in", status = "Success") => {
+const logAction = async (action, details, ip = "127.0.0.1", adminEmail = "admin@campuseats.com", status = "Success") => {
   try {
     await ActivityLog.create({ action, details, ip, adminEmail, status });
   } catch (e) {
@@ -28,7 +28,19 @@ const handleAdminLogin = async (req, res) => {
     }
 
     const trimmedEmail = email.trim().toLowerCase();
-    const admin = await Admin.findOne({ email: trimmedEmail });
+    let admin = await Admin.findOne({ email: trimmedEmail });
+
+    // Ensure default CampusEats demo admin works seamlessly
+    if (!admin && trimmedEmail === "admin@campuseats.com" && password === "admin123") {
+      const hashedPassword = await bcrypt.hash("admin123", 10);
+      admin = await Admin.create({
+        email: "admin@campuseats.com",
+        password: hashedPassword,
+        name: "CampusEats Admin",
+        role: "admin",
+      });
+    }
+
     if (!admin) {
       await logAction("Failed Login", `Unknown email: ${trimmedEmail}`, ip, trimmedEmail, "Failed");
       return res.status(401).json({ message: "Invalid email or password" });
@@ -55,7 +67,7 @@ const handleAdminLogin = async (req, res) => {
 
     const token = jwt.sign(
       { adminId: admin._id, email: admin.email, role: admin.role || "admin" },
-      process.env.JWT_SECRET || "srec_super_secure_jwt_secret_2025",
+      process.env.JWT_SECRET || "campuseats_super_secure_jwt_secret_2026",
       { expiresIn: "1d" }
     );
 

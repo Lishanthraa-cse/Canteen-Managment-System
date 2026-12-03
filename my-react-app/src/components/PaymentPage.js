@@ -93,7 +93,7 @@ const PaymentPage = () => {
   }, []);
 
   const totalAmount = orderDetails ? Number(orderDetails.totalAmount || 0).toFixed(2) : "0.00";
-  const upiPayload = `upi://pay?pa=canteen@srec.ac.in&pn=SREC%20Smart%20Canteen&am=${totalAmount}&cu=INR&tn=Order`;
+  const upiPayload = `upi://pay?pa=canteen@campuseats&pn=CampusEats&am=${totalAmount}&cu=INR&tn=Order`;
 
   // Submit order to backend & complete payment
   const completeOrderWithBackend = useCallback(async (methodUsed, txnId) => {
@@ -113,7 +113,7 @@ const PaymentPage = () => {
           totalAmount: Number(orderDetails.totalAmount),
           paymentStatus: methodUsed === "Cash" ? "PENDING" : "PAID",
           paymentMethod: methodUsed,
-          transactionId: txnId || `TXN-SREC-${Math.floor(100000 + Math.random() * 900000)}`,
+          transactionId: txnId || `TXN-CE-${Math.floor(100000 + Math.random() * 900000)}`,
           orderType: orderDetails.orderType || "normal",
           scheduleTime: orderDetails.scheduleTime || null,
           notes: orderDetails.notes || "",
@@ -298,7 +298,7 @@ const PaymentPage = () => {
                   <p className="qr-caption">
                     Scan with any UPI App (<strong>GPay, PhonePe, Paytm, BHIM</strong>)
                   </p>
-                  <span className="upi-vpa-pill">UPI ID: canteen@srec.ac.in</span>
+                  <span className="upi-vpa-pill">UPI ID: canteen@campuseats</span>
                 </div>
               )}
 
@@ -375,7 +375,7 @@ const PaymentPage = () => {
                 <div className="card-chip"></div>
                 <div className="card-number">•••• •••• •••• 4242</div>
                 <div className="card-footer-row">
-                  <span>SREC STUDENT SMART CARD</span>
+                  <span>CAMPUSEATS STUDENT SMART CARD</span>
                   <span>12/28</span>
                 </div>
               </div>
@@ -414,7 +414,7 @@ const PaymentPage = () => {
           </button>
 
           <div className="payment-security-footer">
-            <FaShieldAlt /> SREC 256-Bit SSL Instant Payment Gateway Simulation
+            <FaShieldAlt /> CampusEats 256-Bit SSL Instant Payment Gateway Simulation
           </div>
         </div>
       </main>
@@ -430,7 +430,7 @@ const PaymentPage = () => {
 
             <h2>Waiting for UPI Approval</h2>
             <p className="sim-sub">
-              Open your <strong>{simulatedAppName}</strong> app and approve the request of <strong>₹{totalAmount}</strong> for <strong>SREC Smart Canteen</strong>.
+              Open your <strong>{simulatedAppName}</strong> app and approve the request of <strong>₹{totalAmount}</strong> for <strong>CampusEats</strong>.
             </p>
 
             <div className="sim-countdown-badge">

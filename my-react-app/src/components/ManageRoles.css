@@ -1,28 +1,47 @@
 .manage-roles-container {
     padding: 2rem;
   }
-  
+
+  .add-role-form,
+  .add-permission-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
   .add-role-form input,
   .add-permission-form input {
     padding: 0.5rem;
-    margin-right: 0.5rem;
+    flex: 1 1 200px;
+    min-width: 0;
   }
-  
+
   .add-role-form button,
   .add-permission-form button {
     padding: 0.5rem 1rem;
     background: #4caf50;
     color: white;
     border: none;
+    border-radius: 6px;
     cursor: pointer;
   }
-  
+
   .role-card {
     background: #f3f3f3;
     margin-top: 1rem;
     padding: 1rem;
     border-radius: 8px;
   }
+
+@media (max-width: 640px) {
+  .manage-roles-container {
+    padding: 1rem;
+  }
+  .add-role-form button,
+  .add-permission-form button {
+    width: 100%;
+  }
+}
 
 /* Dark theme overrides */
 body.dark-theme .manage-roles-container,

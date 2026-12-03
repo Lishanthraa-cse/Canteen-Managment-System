@@ -18,12 +18,12 @@ const createAdmin = async () => {
     await mongoose.connect(MONGO_URI);
     console.log('✅ MongoDB Connected');
 
-    const existingAdmin = await Admin.findOne({ email: 'admin@srec.ac.in' });
+    const existingAdmin = await Admin.findOne({ email: 'admin@campuseats.com' });
     if (existingAdmin) {
       const hashedPassword = await bcrypt.hash('admin123', 10);
       existingAdmin.password = hashedPassword;
       existingAdmin.role = existingAdmin.role || 'admin';
-      existingAdmin.name = existingAdmin.name || 'SREC Canteen Admin';
+      existingAdmin.name = existingAdmin.name || 'CampusEats Admin';
       await existingAdmin.save();
       console.log('✅ Existing admin found. Password successfully re-hashed to bcrypt (admin123)');
       await mongoose.disconnect();
@@ -33,12 +33,13 @@ const createAdmin = async () => {
     const hashedPassword = await bcrypt.hash('admin123', 10);
 
     const admin = new Admin({
-      email: 'admin@srec.ac.in',
+      email: 'admin@campuseats.com',
       password: hashedPassword,
+      name: 'CampusEats Admin',
     });
 
     await admin.save();
-    console.log('✅ Admin created successfully (admin@srec.ac.in / admin123)');
+    console.log('✅ Admin created successfully (admin@campuseats.com / admin123)');
     await mongoose.disconnect();
     process.exit(0);
   } catch (err) {

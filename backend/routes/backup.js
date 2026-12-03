@@ -28,7 +28,7 @@ router.get("/backup", async (req, res) => {
 
     const backupData = {
       timestamp: new Date().toISOString(),
-      canteen: "SREC Smart Canteen",
+      canteen: "CampusEats",
       version: "2.0.0",
       stats: {
         totalMenuItems: menu.length,

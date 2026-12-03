@@ -84,7 +84,7 @@ const SignUp = () => {
             <FaEnvelope className="icon" />
             <input
               type="email"
-              placeholder="College Email (@srec.ac.in)"
+              placeholder="Email Address (any email ID)"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required

@@ -30,7 +30,7 @@ const AdminLogs = () => {
             action: "Admin Login",
             details: "Logged into Admin Operations Panel",
             ip: "127.0.0.1",
-            adminEmail: "admin@srec.ac.in",
+            adminEmail: "admin@campuseats.com",
             status: "Success",
             createdAt: new Date().toISOString(),
           },
@@ -65,7 +65,7 @@ const AdminLogs = () => {
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.setAttribute("download", `srec_canteen_audit_logs_${Date.now()}.csv`);
+    link.setAttribute("download", `campuseats_audit_logs_${Date.now()}.csv`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -117,7 +117,7 @@ const AdminLogs = () => {
                         <strong>{log.action}</strong>
                       </td>
                       <td>{log.details || "-"}</td>
-                      <td>{log.adminEmail || "admin@srec.ac.in"}</td>
+                      <td>{log.adminEmail || "admin@campuseats.com"}</td>
                       <td>
                         <code>{log.ip}</code>
                       </td>

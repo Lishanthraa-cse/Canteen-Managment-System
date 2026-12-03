@@ -260,3 +260,39 @@ body.dark-theme input:checked + .slider,
 .admin-portal-root.dark-theme input:checked + .slider {
   background-color: #ea580c !important;
 }
+
+@media (max-width: 768px) {
+  .security-top-nav {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .security-top-nav h2 {
+    font-size: 1.15rem;
+  }
+  .security-container {
+    padding: 20px 14px 60px;
+  }
+  .security-card {
+    padding: 22px 16px;
+    border-radius: 16px;
+  }
+  .form-grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .pref-row {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .timeout-select {
+    width: 100%;
+  }
+}

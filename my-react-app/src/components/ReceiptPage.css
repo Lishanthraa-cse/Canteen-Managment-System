@@ -312,16 +312,28 @@
     align-items: stretch;
     gap: 16px;
   }
+  .invoice-brand {
+    flex-wrap: wrap;
+  }
+  .invoice-meta-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
   .invoice-token-box {
     text-align: left;
     display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
     justify-content: space-between;
     align-items: center;
   }
+  .receipt-actions-row,
   .receipt-actions-bar {
     flex-direction: column;
     gap: 10px;
   }
+  .receipt-actions-row button,
+  .receipt-actions-row a,
   .receipt-actions-bar button,
   .receipt-actions-bar a {
     width: 100%;

@@ -295,19 +295,19 @@ const sampleSpecials = [
 
 const sampleFeedbacks = [
   {
-    email: "priya.22cse@srec.ac.in",
+    email: "priya.22cse@campuseats.com",
     customerName: "Priya R.",
     rating: 5,
     feedback: "The Masala Dosa was super crispy and the filter coffee is the best on campus! Online ordering saved me 15 minutes of queue time.",
   },
   {
-    email: "karthik.23mech@srec.ac.in",
+    email: "karthik.23mech@campuseats.com",
     customerName: "Karthik S.",
     rating: 5,
     feedback: "Loved the UPI QR payment and instant token generation. Food was ready right when I reached the counter!",
   },
   {
-    email: "ananya.21it@srec.ac.in",
+    email: "ananya.21it@campuseats.com",
     customerName: "Ananya M.",
     rating: 4,
     feedback: "The AI assistant gave great budget recommendations for lunch under ₹60. Highly recommend the Schezwan rice.",
@@ -321,17 +321,17 @@ async function seedDatabase() {
     console.log("✅ Connected to MongoDB");
 
     // 1. Seed or Verify Admin
-    const adminEmail = "admin@srec.ac.in";
+    const adminEmail = "admin@campuseats.com";
     const existingAdmin = await Admin.findOne({ email: adminEmail });
     if (!existingAdmin) {
       const hashedPassword = await bcrypt.hash("admin123", 10);
       await Admin.create({
         email: adminEmail,
         password: hashedPassword,
-        name: "SREC Canteen Admin",
+        name: "CampusEats Admin",
         role: "admin",
       });
-      console.log("✅ Default Admin created: admin@srec.ac.in / admin123");
+      console.log("✅ Default Admin created: admin@campuseats.com / admin123");
     } else {
       console.log("ℹ️ Default Admin already exists");
     }
@@ -366,7 +366,7 @@ async function seedDatabase() {
       await Order.create({
         orderNumber: "ORD-9012",
         customerName: "Priya R.",
-        email: "priya.22cse@srec.ac.in",
+        email: "priya.22cse@campuseats.com",
         phone: "9876543210",
         tableNumber: "Counter 1",
         items: [

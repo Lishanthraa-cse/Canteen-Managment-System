@@ -499,10 +499,92 @@
 }
 
 @media (max-width: 768px) {
-  .kpi-cards-grid {
-    grid-template-columns: 1fr;
+  .admin-portal-root {
+    flex-direction: column;
+  }
+  .admin-sidebar,
+  .admin-sidebar.open,
+  .admin-sidebar.collapsed {
+    width: 100%;
+    height: auto;
+    position: sticky;
+    top: 0;
+    z-index: 200;
+  }
+  .admin-brand-header {
+    padding: 12px 16px;
+  }
+  .admin-sidebar.collapsed .sidebar-nav-list,
+  .admin-sidebar.collapsed .sidebar-footer-box {
+    display: none;
+  }
+  .sidebar-nav-list {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 8px 12px;
+    gap: 6px;
+  }
+  .sidebar-nav-list::-webkit-scrollbar {
+    display: none;
+  }
+  .sidebar-nav-link {
+    white-space: nowrap;
+    padding: 8px 12px;
+    font-size: 0.82rem;
+    flex-shrink: 0;
+  }
+  .sidebar-footer-box {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 8px 12px;
   }
   .admin-main-viewport {
-    padding: 20px 16px;
+    padding: 18px 14px 48px;
+    width: 100%;
+  }
+  .admin-topbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .topbar-welcome h1 {
+    font-size: 1.45rem;
+  }
+  .topbar-right-actions {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  .topbar-right-actions .sync-btn,
+  .topbar-right-actions .view-live-orders-btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .kpi-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .chart-panel,
+  .recent-orders-admin-panel {
+    padding: 16px 14px;
+  }
+  .panel-header-row {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-main-viewport {
+    padding: 14px 10px 40px;
+  }
+  .chart-canvas-wrap {
+    height: 210px;
+  }
+  .doughnut-wrap {
+    height: 190px;
   }
 }

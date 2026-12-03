@@ -43,7 +43,7 @@ const HomePage = () => {
       <section className="hero-section">
         <div className="hero-content">
           <div className="hero-pill">
-            <FaStar className="pill-star" /> College Smart Canteen Management System 2.0
+            <FaStar className="pill-star" /> CampusEats 2.0
           </div>
           <h1 className="hero-headline">
             Skip The Lines. <br />

@@ -12,7 +12,7 @@ const resolveUser = async (req) => {
       const token = authHeader.split(" ")[1];
       const decoded = jwt.verify(
         token,
-        process.env.JWT_SECRET || "srec_super_secure_jwt_secret_2025"
+        process.env.JWT_SECRET || "campuseats_super_secure_jwt_secret_2026"
       );
       if (decoded.userId) {
         return await User.findById(decoded.userId);

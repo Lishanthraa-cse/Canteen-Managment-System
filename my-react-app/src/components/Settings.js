@@ -163,7 +163,7 @@ const Settings = () => {
             </div>
             <div className="verified-badge-wrap">
               <span className="user-verified-badge">
-                <FaCheckCircle className="badge-icon" /> SREC Verified Account
+                <FaCheckCircle className="badge-icon" /> CampusEats Verified Account
               </span>
             </div>
           </div>
@@ -327,10 +327,10 @@ const Settings = () => {
                   <div className="profile-hero-meta">
                     <h3>{name || "Student User"}</h3>
                     <p className="hero-email">
-                      <FaEnvelope /> {currentUser?.email || "student@srec.ac.in"}
+                      <FaEnvelope /> {currentUser?.email || "student@campuseats.com"}
                     </p>
                     <span className="institution-pill">
-                      <FaGraduationCap /> Sri Ramakrishna Engineering College
+                      <FaGraduationCap /> CampusEats Smart Dining
                     </span>
                   </div>
                 </div>
@@ -464,7 +464,7 @@ const Settings = () => {
                     </div>
                     <div className="pref-item-info">
                       <h4>Eco-Friendly Wooden Cutlery</h4>
-                      <p>Support SREC's Green Campus initiative by opting for biodegradable spoons and forks.</p>
+                      <p>Support CampusEats' Green Campus initiative by opting for biodegradable spoons and forks.</p>
                     </div>
                     <button
                       type="button"
@@ -553,7 +553,7 @@ const Settings = () => {
               <div className="settings-tab-pane">
                 <div className="pane-header">
                   <h2>Security & Password</h2>
-                  <p>Keep your SREC student account protected with encrypted credentials.</p>
+                  <p>Keep your CampusEats student account protected with encrypted credentials.</p>
                 </div>
 
                 <form className="settings-form-grid" onSubmit={handleUpdatePassword}>

@@ -341,7 +341,7 @@ router.post("/", async (req, res) => {
 
     // 12. GENERAL TIMINGS & PAYMENTS
     if (query.includes("timing") || query.includes("hours") || query.includes("open") || query.includes("close")) {
-      const reply = "⏰ **SREC Canteen Timings:**\n• Mon – Sat: **7:30 AM to 7:00 PM**\n• Breakfast: 7:30 AM – 11:00 AM\n• Lunch: 11:30 AM – 3:00 PM\n• Evening Snacks & Tea: 3:30 PM – 6:30 PM";
+      const reply = "⏰ **CampusEats Timings:**\n• Mon – Sat: **7:30 AM to 7:00 PM**\n• Breakfast: 7:30 AM – 11:00 AM\n• Lunch: 11:30 AM – 3:00 PM\n• Evening Snacks & Tea: 3:30 PM – 6:30 PM";
       return res.json({ response: reply, suggestions: ["Check Rush", "Today's Specials", "What's under ₹50?"] });
     }
 
@@ -352,7 +352,7 @@ router.post("/", async (req, res) => {
 
     // 13. GREETINGS & DEFAULT
     if (query.includes("hello") || query.includes("hi") || query.includes("hey")) {
-      const reply = `👋 **Hello and welcome to SREC Smart Canteen AI!**\nI'm your 24/7 food assistant. You can ask me:\n• "Suggest a ₹80 lunch combo"\n• "Is there a rush right now?"\n• "Calories in Masala Dosa"\n• "Surprise me with a meal 🎲"\n• "Show pure veg items under ₹50"`;
+      const reply = `👋 **Hello and welcome to CampusEats AI!**\nI'm your 24/7 food assistant. You can ask me:\n• "Suggest a ₹80 lunch combo"\n• "Is there a rush right now?"\n• "Calories in Masala Dosa"\n• "Surprise me with a meal 🎲"\n• "Show pure veg items under ₹50"`;
       return res.json({
         response: reply,
         suggestions: ["🍱 Build ₹80 Combo", "⏱️ Check Rush", "🎲 Surprise Me!", "🌱 Pure Veg"],

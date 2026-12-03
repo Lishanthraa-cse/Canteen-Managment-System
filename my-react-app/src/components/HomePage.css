@@ -629,8 +629,57 @@
 }
 
 @media (max-width: 640px) {
+  .landing-nav {
+    padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .landing-nav-actions {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .nav-ghost-btn,
+  .nav-login-btn,
+  .nav-admin-btn {
+    padding: 8px 12px;
+    font-size: 0.84rem;
+    flex: 1 1 auto;
+    justify-content: center;
+    text-align: center;
+  }
+  .hero-section {
+    padding: 28px 16px 48px;
+    gap: 32px;
+  }
   .hero-headline {
-    font-size: 2.2rem;
+    font-size: 2rem;
+  }
+  .hero-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cta-primary-btn,
+  .cta-secondary-btn {
+    justify-content: center;
+    text-align: center;
+  }
+  .stats-strip {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 24px 16px;
+    gap: 16px;
+  }
+  .features-grid-section,
+  .portals-section {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .portal-banner {
+    padding: 28px 20px;
+  }
+  .portal-btn-row {
+    flex-wrap: wrap;
   }
   .features-grid {
     grid-template-columns: 1fr;
@@ -641,6 +690,15 @@
   .landing-brand-logo {
     height: 38px;
     max-width: 140px;
+  }
+}
+
+@media (max-width: 420px) {
+  .stats-strip {
+    grid-template-columns: 1fr;
+  }
+  .hero-headline {
+    font-size: 1.75rem;
   }
 }
 

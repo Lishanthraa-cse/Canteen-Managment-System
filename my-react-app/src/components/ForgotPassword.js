@@ -11,8 +11,8 @@ const ForgotPassword = () => {
     e.preventDefault();
     setMessage("");
 
-    if (!email.endsWith("@srec.ac.in")) {
-      setMessage("❌ Please enter a valid @srec.ac.in email.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setMessage("❌ Please enter a valid email address.");
       return;
     }
 

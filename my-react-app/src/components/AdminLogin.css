@@ -216,3 +216,30 @@
   color: #64748b;
   margin-top: 24px;
 }
+
+@media (max-width: 480px) {
+  .admin-login-root {
+    padding: 16px 12px;
+  }
+  .login-backdrop-glow {
+    width: 320px;
+    height: 320px;
+  }
+  .admin-login-card {
+    padding: 26px 18px;
+    border-radius: 18px;
+  }
+  .admin-login-header h1 {
+    font-size: 1.38rem;
+  }
+  .demo-credentials-badge {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 12px;
+  }
+  .auto-fill-btn {
+    justify-content: center;
+    padding: 8px 12px;
+  }
+}

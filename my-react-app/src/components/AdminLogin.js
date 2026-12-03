@@ -45,7 +45,7 @@ const AdminLogin = () => {
   };
 
   const handleAutoFillDemo = () => {
-    setEmail("admin@srec.ac.in");
+    setEmail("admin@campuseats.com");
     setPassword("admin123");
     showToast("Filled demo admin credentials!", "info");
   };
@@ -71,7 +71,7 @@ const AdminLogin = () => {
         <div className="demo-credentials-badge">
           <div className="demo-text">
             <strong>Recruiter / Demo Credentials:</strong>
-            <span>admin@srec.ac.in • admin123</span>
+            <span>admin@campuseats.com • admin123</span>
           </div>
           <button type="button" className="auto-fill-btn" onClick={handleAutoFillDemo}>
             <FaKey /> Auto Fill
@@ -83,7 +83,7 @@ const AdminLogin = () => {
             <FaEnvelope className="input-icon" />
             <input
               type="email"
-              placeholder="Admin Email (@srec.ac.in)"
+              placeholder="Admin Email Address"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
@@ -116,7 +116,7 @@ const AdminLogin = () => {
         </form>
 
         <div className="admin-login-footer">
-          <span>Protected by SREC Department Security • JWT Encrypted</span>
+          <span>Protected by CampusEats Security • JWT Encrypted</span>
         </div>
       </div>
     </div>

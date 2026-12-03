@@ -459,3 +459,50 @@ body.dark-theme .btn-delivered:hover,
 .admin-portal-root.dark-theme .btn-delivered:hover {
   background: #059669 !important;
 }
+
+@media (max-width: 768px) {
+  .notif-top-nav {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .notif-top-nav h2 {
+    font-size: 1.15rem;
+  }
+  .top-actions {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .notif-container {
+    margin: 20px auto;
+    padding: 0 12px;
+  }
+  .notif-card {
+    padding: 16px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .notif-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .notif-headline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .notif-actions-row {
+    flex-wrap: wrap;
+  }
+  .top-actions {
+    justify-content: stretch;
+  }
+  .sync-btn,
+  .clear-all-btn {
+    flex: 1;
+    justify-content: center;
+  }
+}

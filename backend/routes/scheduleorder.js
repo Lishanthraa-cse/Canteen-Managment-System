@@ -22,7 +22,7 @@ router.post("/", async (req, res) => {
 
     const newOrder = new Order({
       customerName: customerName || "Student",
-      email: email || "student@srec.ac.in",
+      email: email || "student@campuseats.com",
       phone: phone || "Not Provided",
       tableNumber: tableNumber || "Takeaway",
       scheduleTime: scheduleTime,

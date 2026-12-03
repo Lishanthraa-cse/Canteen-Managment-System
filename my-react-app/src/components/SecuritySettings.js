@@ -70,7 +70,7 @@ const SecuritySettings = () => {
             <FaKey className="key-icon" />
             <div>
               <h3>Change Operations Password</h3>
-              <p>Update credentials for SREC canteen administrative access.</p>
+              <p>Update credentials for CampusEats administrative access.</p>
             </div>
           </div>
 
@@ -122,7 +122,7 @@ const SecuritySettings = () => {
             <div className="pref-row">
               <div>
                 <h4>Two-Factor Authentication (2FA)</h4>
-                <p>Require verification code via SREC faculty email on login</p>
+                <p>Require verification code via registered admin email on login</p>
               </div>
               <label className="switch-toggle">
                 <input

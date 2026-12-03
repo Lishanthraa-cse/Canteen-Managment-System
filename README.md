@@ -1,4 +1,4 @@
-# 🍽️ Campus Canteen Management System (SREC Canteen)
+# 🍽️ CampusEats — Smart Campus Canteen Management System
 > **An enterprise-grade, real-time campus dining & order orchestration platform engineered with modern full-stack best practices.**
 
 [![React](https://img.shields.io/badge/Frontend-React%2019-61dafb?logo=react&logoColor=black)](https://react.dev/)
@@ -152,13 +152,13 @@ Frictionless 1-click login buttons are embedded directly on both login pages for
 
 ### Admin / Kitchen Operations Portal:
 - **URL**: `http://localhost:3000/adminlogin`
-- **Email**: `admin@srec.ac.in`
+- **Email**: `admin@campuseats.com`
 - **Password**: `admin123`
 - *(Or click the green **"Auto-Fill Demo Credentials"** button on the screen)*
 
 ### Student / Customer Portal:
 - **URL**: `http://localhost:3000/login`
-- *(Click the blue **"1-Click Student Demo Access"** button to explore as Priya - SREC Student)*
+- *(Click the blue **"1-Click Student Demo Access"** button to explore as Priya - Demo Student)*
 
 ---
 

@@ -13,7 +13,7 @@ const authenticateAdmin = (req, res, next) => {
 
     const decoded = jwt.verify(
       token,
-      process.env.JWT_SECRET || "srec_super_secure_jwt_secret_2025"
+      process.env.JWT_SECRET || "campuseats_super_secure_jwt_secret_2026"
     );
     req.adminId = decoded.adminId || decoded.id;
     req.adminEmail = decoded.email;

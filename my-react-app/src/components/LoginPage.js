@@ -72,13 +72,13 @@ const LoginPage = () => {
   const handleDemoLogin = () => {
     const demoUser = {
       id: "demo_student_id",
-      email: "student@srec.ac.in",
+      email: "student@campuseats.com",
       name: "Priya (Demo Student)",
       phone: "9876543210",
     };
     setCurrentUser(demoUser);
     localStorage.setItem("userEmail", demoUser.email);
-    setUserSession(demoUser, "demo_jwt_token_srec");
+    setUserSession(demoUser, "demo_jwt_token_campuseats");
     showToast("Logged in as Demo Student!", "success");
     navigate("/usershomepage");
   };
@@ -100,7 +100,7 @@ const LoginPage = () => {
         <div className="demo-helper-strip" onClick={handleDemoLogin}>
           <div>
             <strong>1-Click Student Demo Access</strong>
-            <span>Click to explore app as Priya (SREC CSE)</span>
+            <span>Click to explore app as Priya (Demo Student)</span>
           </div>
           <button type="button" className="demo-fill-btn">
             Quick In ➔
@@ -112,7 +112,7 @@ const LoginPage = () => {
             <FaEnvelope className="icon" />
             <input
               type="email"
-              placeholder="Student Email (@srec.ac.in)"
+              placeholder="Email Address (any email ID)"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required

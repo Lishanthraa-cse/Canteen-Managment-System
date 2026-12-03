@@ -96,9 +96,31 @@
   gap: 20px;
 }
 
+@media (max-width: 768px) {
+  .specials-top-nav {
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .specials-top-nav h2 {
+    font-size: 1.15rem;
+  }
+  .specials-container {
+    margin: 20px auto;
+    padding: 0 12px;
+    gap: 24px;
+  }
+  .specials-form-card {
+    padding: 20px 16px;
+  }
+}
+
 @media (max-width: 640px) {
   .form-grid-2 {
     grid-template-columns: 1fr;
+  }
+  .submit-special-btn {
+    width: 100%;
   }
 }
 
@@ -170,7 +192,7 @@
 
 .specials-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
   gap: 24px;
 }
 

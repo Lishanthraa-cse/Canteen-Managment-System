@@ -72,7 +72,7 @@ const UsersHomepage = () => {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          email: currentUser?.email || "student@srec.ac.in",
+          email: currentUser?.email || "student@campuseats.com",
           customerName: currentUser?.name || "Student",
           rating: feedbackRating,
           feedback: feedbackText.trim(),
@@ -108,7 +108,7 @@ const UsersHomepage = () => {
         {/* Welcome Greeting Banner */}
         <section className="welcome-banner">
           <div className="welcome-text-col">
-            <span className="campus-badge">CAMPUSEATS SMART DINING</span>
+            <span className="campus-badge">CAMPUSEATS SMART CAMPUS</span>
             <h1>
               Welcome back, <span className="highlight-name">{currentUser?.name || "Student"}!</span> 👋
             </h1>

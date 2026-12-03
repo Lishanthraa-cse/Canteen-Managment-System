@@ -570,13 +570,26 @@
     grid-template-columns: 1fr;
   }
   .orders-top-nav {
-    padding: 14px 18px;
+    padding: 14px 16px;
+    flex-wrap: wrap;
+    gap: 10px;
   }
   .manager-body-container {
-    padding: 20px 14px 60px;
+    padding: 18px 12px 60px;
   }
   .search-box {
     min-width: 100%;
+    width: 100%;
+  }
+  .status-filter-pills {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+  .filter-pill {
+    white-space: nowrap;
   }
 }
 

@@ -18,7 +18,7 @@ const server = http.createServer(app);
 
 // Check for JWT secret
 if (!process.env.JWT_SECRET) {
-  process.env.JWT_SECRET = "srec_canteen_super_secure_jwt_secret_2026";
+  process.env.JWT_SECRET = "campuseats_super_secure_jwt_secret_2026";
   console.log("⚠️ JWT_SECRET not provided in .env, using fallback secret.");
 }
 
@@ -206,7 +206,7 @@ app.get("/api/me", async (req, res) => {
 app.get("/api/health", (req, res) => {
   res.json({
     status: "ok",
-    service: "SREC Smart Canteen Management API",
+    service: "CampusEats Management API",
     version: "2.0.0",
     time: new Date().toISOString(),
   });
@@ -249,4 +249,4 @@ app.use((err, req, res, next) => {
 
 // Start Server
 const PORT = process.env.PORT || 5000;
-server.listen(PORT, () => console.log(`🚀 SREC Canteen Server running on port ${PORT}`));
+server.listen(PORT, () => console.log(`🚀 CampusEats Server running on port ${PORT}`));
