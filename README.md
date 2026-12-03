@@ -7,6 +7,7 @@
 [![Socket.IO](https://img.shields.io/badge/Real--Time-Socket.IO%20v4-010101?logo=socket.io&logoColor=white)](https://socket.io/)
 [![JWT](https://img.shields.io/badge/Auth-Pure%20JWT%20Tokens-black?logo=jsonwebtokens)](https://jwt.io/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Live URL](https://campuseats-bkae.onrender.com/)](LICENSE) 
 
 ---
 
